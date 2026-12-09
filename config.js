@@ -22,7 +22,7 @@ const CONFIG = {
     /* ══════ SERVER 2 ══════ */
     {
       name: "AXT SMP",
-      logo: "",
+      logo: "images/axtsmp.png",
       ip: "axtsmp.aternos.me",
       port: 35576,
       edition: "BEDROCK",
