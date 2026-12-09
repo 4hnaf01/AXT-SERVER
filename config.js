@@ -42,7 +42,19 @@ const CONFIG = {
       categories: [["BEDROCK","blue"],["HARDCORE","red"],["SMP","purple"]],
       accent: "",
       button: "JOIN"
-    }
+    },
+        /* ══════ SERVER 3 ══════ */
+    {
+      name: "ATM LEGENDS",
+      logo: "",
+      ip: "atmlegends.aternos.me",
+      port: 24533,
+      edition: "BEDROCK",
+      online: false,
+      categories: [["BEDROCK","blue"],["SURVIVAL","green"],["SMP","purple"]],
+      accent: "",
+      button: "JOIN"
+  }
   ],
   community: [ // more cards can be added. icon: "discord" | "youtube" | "instagram" | "facebook" | any emoji. handle = text under the name
     {icon:"discord", name:"AXT Discord", handle:"discord.gg/axtserver", desc:"Chat with players, get support and join events.", button:"Join Discord", url:"https://discord.gg/YOUR-INVITE", color:"#5865F2"}
