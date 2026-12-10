@@ -1,6 +1,6 @@
 /* AXT SERVER configuration. Edit server details here. */
 const CONFIG = {
-  name: "   AXT SERVER",
+  name: "AXT SERVER",
   about: { createdBy: "NotAhnafXD", createdOn: "10 December 2026", lastUpdated: "10 December 2026", version: "v1.0" },  // createdOn: add the real date
   shortName: "AXT.",          // short logo text in the navbar
   tagline: "Play, build, and compete in an exciting Minecraft world. Join the adventure today!",
