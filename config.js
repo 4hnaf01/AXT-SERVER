@@ -5,7 +5,7 @@ const CONFIG = {
   shortName: "AXT.",          // short logo text in the navbar
   tagline: "Play, build, and compete in an exciting Minecraft world. Join the adventure today!",
   footerDesc: "AXT SERVER is a Java and Bedrock SMP community. Build, explore and compete with friends.",
-  bannerImage: "images/banner.jpg",
+  bannerImage: "images/banner.png",
   nav: [["Home","#home"],["Servers","#servers"],["Community","#community"],["Creators","#creators"]],
   servers: [
     /* ══════ SERVER 1 ══════  (copy a whole { ... }, block to add a new server) */
