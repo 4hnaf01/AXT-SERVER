@@ -38,19 +38,19 @@ const CONFIG = {
       ip: "axthardcore.aternos.me",
       port: 24533,
       edition: "BEDROCK",
-      online: false,
+      online: true,
       categories: [["BEDROCK","blue"],["HARDCORE","red"],["SMP","purple"]],
       accent: "",
       button: "JOIN"
     },
-        /* ══════ SERVER 3 ══════ */
+        /* ══════ SERVER 4 ══════ */
     {
       name: "ATM LEGENDS",
       logo: "",
       ip: "atmlegends.aternos.me",
       port: 24533,
       edition: "BEDROCK",
-      online: false,
+      online: true,
       categories: [["BEDROCK","blue"],["SURVIVAL","green"],["SMP","purple"]],
       accent: "",
       button: "JOIN"
