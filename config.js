@@ -81,7 +81,7 @@ const CONFIG = {
     ["Rules", ["Be respectful to every player.","No cheating, x-ray or exploits.","No griefing or stealing.","No spam or advertising."]],
     ["How to Join Java", ["Open Minecraft Java Edition.","Go to Multiplayer → Add Server.","Paste the server IP and press Join."]],
     ["How to Join Bedrock/PE", ["Open Minecraft Bedrock/PE Edition.","Go to Servers → Add Server.","Paste the server IP-Address and press Add server."]],
-    ["Announcements", ["Want to join our server? Please contact the Server Admin or Creator to request access.","Access is granted only after approval. Unauthorized access is not permitted."]],
+    ["Server Access", ["Want to join our server? Please contact the Server Admin or Creator to request access.","Access is granted only after approval. Unauthorized access is not permitted."]],
     ["Announcements", "No New Announcements."]
   ],
   /* AUTH: real accounts via Firebase Authentication (free). Setup:
