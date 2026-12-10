@@ -58,17 +58,18 @@ const CONFIG = {
   }
   ],
   community: [ // more cards can be added. icon: "discord" | "youtube" | "instagram" | "facebook" | any emoji. handle = text under the name
-    {icon:"discord", name:"AXT Discord", handle:"axtserver", desc:"Chat with players, get support and join events.", button:"Join Discord", url:"https://discord.gg/YOUR-INVITE", color:"#5865F2"}
+    {icon:"discord", name:"AXT Discord", handle:"axtserver", desc:"Chat with players, get support and join events.", button:"Join Discord", url:"https://discord.gg/5hX2YjtTP", color:"#5865F2"}
   ],
   creators: [  // more creators/platforms can be added
     {icon:"youtube", platform:"YouTube", name:"@notahnafxd", desc:"Gameplay, trailers and tutorials.", url:"https://youtube.com/@notahnafxd", color:"#ff0033"},
     {icon:"instagram", platform:"Instagram", name:"@notahnafxd", desc:"Screenshots, news and behind the scenes.", url:"https://instagram.com/notahnafxd", color:"#d6249f"}
   ],
   readme: [    // [heading, text or [list items]]
-    ["About", "AXT SERVER is a community Java Edition survival SMP."],
+    ["About", "AXT SERVER is a community Java and Bedrock Edition survival, Hardcore SMP."],
     ["Rules", ["Be respectful to every player.","No cheating, x-ray or exploits.","No griefing or stealing.","No spam or advertising."]],
+    ["How to Join", ["Open Minecraft Java Edition.","Go to Multiplayer → Add Server.","Paste the server IP and press Join.","Open Minecraft Bedrock/PE Edition.","Go to Servers → Add Server.","Paste the server IP-Address and press Add server."]],
     ["How to Join", ["Open Minecraft Java Edition.","Go to Multiplayer → Add Server.","Paste the server IP and press Join."]],
-    ["Announcements", "Write your latest news here."]
+    ["Announcements", "No New Announcements."]
   ],
   /* AUTH: real accounts via Firebase Authentication (free). Setup:
      1) console.firebase.google.com → create project → Build → Authentication → enable Email/Password
