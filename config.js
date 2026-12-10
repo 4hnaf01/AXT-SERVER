@@ -58,7 +58,7 @@ const CONFIG = {
   }
   ],
   community: [ // more cards can be added. icon: "discord" | "youtube" | "instagram" | "facebook" | any emoji. handle = text under the name
-    {icon:"discord", name:"AXT Discord", handle:"discord.com/1507995456540512296", desc:"Chat with players, get support and join events.", button:"Join Discord", url:"https://discord.gg/YOUR-INVITE", color:"#5865F2"}
+    {icon:"discord", name:"AXT Discord", handle:"axtserver", desc:"Chat with players, get support and join events.", button:"Join Discord", url:"https://discord.gg/YOUR-INVITE", color:"#5865F2"}
   ],
   creators: [  // more creators/platforms can be added
     {icon:"youtube", platform:"YouTube", name:"@notahnafxd", desc:"Gameplay, trailers and tutorials.", url:"https://youtube.com/@notahnafxd", color:"#ff0033"},
