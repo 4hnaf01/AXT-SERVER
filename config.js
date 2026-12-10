@@ -1,17 +1,17 @@
 /* AXT SERVER configuration. Edit server details here. */
 const CONFIG = {
-  name: "AXT SERVER",
-  about: { createdBy: "Ahnaf", createdOn: "", lastUpdated: "10 December 2026", version: "v1.0" },  // createdOn: add the real date
+  name: "   AXT SERVER",
+  about: { createdBy: "NotAhnafXD", createdOn: "10 December 2026", lastUpdated: "10 December 2026", version: "v1.0" },  // createdOn: add the real date
   shortName: "AXT.",          // short logo text in the navbar
   tagline: "Play, build, and compete in an exciting Minecraft world. Join the adventure today!",
-  footerDesc: "AXT SERVER is a Java survival SMP community. Build, explore and compete with friends.",
+  footerDesc: "AXT SERVER is a Java and Bedrock SMP community. Build, explore and compete with friends.",
   bannerImage: "images/banner.jpg",
   nav: [["Home","#home"],["Servers","#servers"],["Community","#community"],["Creators","#creators"]],
   servers: [
     /* ══════ SERVER 1 ══════  (copy a whole { ... }, block to add a new server) */
     {
       name: "AXT NETWORK",
-      logo: "",                 // e.g. "images/surVival.png"  ("" = first letter of the name)
+      logo: "images/axtnetwork.png",                 // e.g. "images/surVival.png"  ("" = first letter of the name)
       ip: "axtnetwork.aterson.me",
       port: 25565,              // number, or "" to hide the port
       edition: "Java",          // "Java" or "Bedrock"
@@ -20,24 +20,24 @@ const CONFIG = {
       accent: "",               // name & hover colour for this card, e.g. "#19F1FB"  ("" = default cyan)
       button: "JOIN"            // text on the button
     },
-    /* ══════ SERVER 2 ══════ */
+        /* ══════ SERVER 2 ══════ */
     {
       name: "AXT SMP",
       logo: "images/axtsmp.png",
       ip: "axtsmp.aternos.me",
-      port: 35576,
+      port: 19132,
       edition: "BEDROCK",
       online: true,
       categories: [["BEDROCK","blue"],["SURVIVAL","green"],["SMP","purple"]],
       accent: "",
       button: "JOIN"
     },
-    /* ══════ SERVER 3 ══════ */
+        /* ══════ SERVER 3 ══════ */
     {
       name: "AXT HARDCORE",
-      logo: "",
+      logo: "images/axthardcore.png",
       ip: "axthardcore.aternos.me",
-      port: 24533,
+      port: 19132,
       edition: "BEDROCK",
       online: true,
       categories: [["BEDROCK","blue"],["HARDCORE","red"],["SMP","purple"]],
@@ -47,12 +47,24 @@ const CONFIG = {
         /* ══════ SERVER 4 ══════ */
     {
       name: "ATM LEGENDS",
-      logo: "",
+      logo: "images/atmlegends.png",
       ip: "atmlegends.aternos.me",
-      port: 24533,
+      port: 19132,
       edition: "BEDROCK",
       online: true,
       categories: [["BEDROCK","blue"],["SURVIVAL","green"],["SMP","purple"]],
+      accent: "",
+      button: "JOIN"
+  },
+       /* ══════ SERVER 5 ══════ */
+    {
+      name: "AXT PVPZONE",
+      logo: "images/axtpvpzone.png",
+      ip: "axtpvpzone.aternos.me",
+      port: 19132,
+      edition: "BEDROCK",
+      online: true,
+      categories: [["BEDROCK","blue"],["SURVIVAL","green"],["PVP","red"]],
       accent: "",
       button: "JOIN"
   }
@@ -67,8 +79,8 @@ const CONFIG = {
   readme: [    // [heading, text or [list items]]
     ["About", "AXT SERVER is a community Java and Bedrock Edition survival, Hardcore SMP."],
     ["Rules", ["Be respectful to every player.","No cheating, x-ray or exploits.","No griefing or stealing.","No spam or advertising."]],
-    ["How to Join", ["Open Minecraft Java Edition.","Go to Multiplayer → Add Server.","Paste the server IP and press Join.","Open Minecraft Bedrock/PE Edition.","Go to Servers → Add Server.","Paste the server IP-Address and press Add server."]],
-    ["How to Join", ["Open Minecraft Java Edition.","Go to Multiplayer → Add Server.","Paste the server IP and press Join."]],
+    ["How to Join Java", ["Open Minecraft Java Edition.","Go to Multiplayer → Add Server.","Paste the server IP and press Join."]],
+    ["How to Join Bedrock/PE", ["Open Minecraft Bedrock/PE Edition.","Go to Servers → Add Server.","Paste the server IP-Address and press Add server."]],
     ["Announcements", "No New Announcements."]
   ],
   /* AUTH: real accounts via Firebase Authentication (free). Setup:
